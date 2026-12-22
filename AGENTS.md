@@ -1,6 +1,6 @@
 # Agent notes: fly_vial
 
-MIT for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
+MITNC-1.0 for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
 
 Connectomes are templates. Each sex loads one published map (FlyWire 139,255 female brain; MaleCNS 166,691 male CNS). The vial does not instantiate a live 139k or 167k LIF.
 

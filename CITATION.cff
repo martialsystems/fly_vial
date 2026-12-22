@@ -4,7 +4,7 @@ message: If you use this locked split, cite the GitHub Release and the Software 
 type: software
 authors:
   - name: Martial Systems LLC
-license: MIT
+license-url: "https://github.com/martialsystems/fly_vial/blob/main/LICENSE"
 repository-code: https://github.com/martialsystems/fly_vial
 url: https://github.com/martialsystems/fly_vial/releases/tag/science-e2e22b7
 abstract: >
